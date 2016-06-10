@@ -4,7 +4,13 @@ Welcome to the Creative-Coding-RAC-Summer-16 wiki!
 
 My Name is Jason Mandel and I am a New Media and Computer Science student at SUNY Purchase and this is Creative Coding, a class I am teaching this summer at the Rye Arts Center. In this class students will get a feel for what it's like to create art with code. The fundamentals of working with computers to make art will be discussed and applied through a variety of projects.
 
-Through programming explorations and more, interesting and fun concepts will be brought forth through the lens of creative projects. Example projects include a goofy meme generator, an animated robot, and a custom “glitchy” video effects filter. We will be exploring the Java language as well fundamental programming principles using Processing, an Open Source developing platform that was born at MIT, and maintained by a large and ever growing, friendly community of Educators, Artists, Architects, and enthusiasts including faculty at NYU, UCLA, and SUNY Purchase among many many others.  All supplies included.
+Through programming explorations and more, interesting and fun concepts will be brought forth through the lens of creative projects. Example projects include a goofy meme generator, an animated robot, and a custom “glitchy” video effects filter. We will be exploring the Java language as well fundamental programming principles using Processing, an Open Source developing platform that was born at MIT, and maintained by a large and ever growing, friendly community of Educators, Artists, Architects, and enthusiasts including faculty at NYU, UCLA, and SUNY Purchase among many many others. Also, did I mention that Processing is free and will run on any machine? You can download it from [here](https://processing.org/) #awesome #sick so with that said, all supplies in this class are included.
+
+# Creative Code in the wild
+
+Here are some examples of interesting projects powered by tools like Processing and others. Very special thank you to my awesome professor,[Tega Brain](http://tegabrain.com/) and [Golan Levin](http://design.cmu.edu/user/290)  Director of the Frank-Ratchye STUDIO for Creative Inquiry and Associate Professor of Electronic Time-Based Art CMU for providing some of these examples.
+
+* Vera-Maria Glahn & Marcus Wendt (Field.io), [Enegy Flow](https://www.field.io/project/energy-flow)
 
 # What is this?
 
