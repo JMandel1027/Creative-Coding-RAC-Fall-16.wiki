@@ -24,3 +24,9 @@ Students will be using this page to share their work and collaborate with other 
 Here is a great [Introduction to Git and GitHub by Daniel Shiffman](https://www.youtube.com/watch?v=BCQHnlnPusY)
 
 Stay tuned for more updates and course syllabus documentation! If someone has any questions about this class please feel free to reach out to me at jasonmandel@ryeartscenter.org
+
+# Perl of Wisdom
+
+Some, good old fashion advice from [John Cage](https://en.wikipedia.org/wiki/John_Cage), provided by [Tega Brain](http://tegabrain.com/)
+
+![Cage-Advice](https://raw.githubusercontent.com/tegacodes/Drawing-Seeing-Moving-with-Code/gh-pages/images/Cage-Advice_LG.jpg)
