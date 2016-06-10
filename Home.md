@@ -25,7 +25,7 @@ Here is a great [Introduction to Git and GitHub by Daniel Shiffman](https://www.
 
 Stay tuned for more updates and course syllabus documentation! If someone has any questions about this class please feel free to reach out to me at jasonmandel@ryeartscenter.org
 
-# Perl of Wisdom
+# Perl of wisdom
 
 Some, good old fashion advice from [John Cage](https://en.wikipedia.org/wiki/John_Cage), provided by [Tega Brain](http://tegabrain.com/)
 
