@@ -8,7 +8,7 @@ Through programming explorations and more, interesting and fun concepts will be 
 
 # What is this?
 
-Students will be using this page to share their work and collaborate with other students on their projects. GitHub is a fantastic and useful tool for collaborating with others on projects. It's used by millions of professionals, educators, students and is one of the most popular project distribution platforms on the planet! 
+Students will be using this page to share their work and collaborate with other students on their projects. GitHub is a fantastic and useful tool for collaborating with others on projects. It's used by millions of professionals, educators, students and is one of the most popular project distribution platform on the planet! 
 
 [Anna's Story](https://www.youtube.com/watch?v=VzuBJTtwm3o)
 
