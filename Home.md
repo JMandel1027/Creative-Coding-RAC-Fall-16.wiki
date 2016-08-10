@@ -1,4 +1,4 @@
-Welcome to the Creative-Coding-RAC-Summer-16 wiki!
+Welcome to the Creative-Coding-RAC-Fall-16 wiki!
 
 # Hello, World!
 
